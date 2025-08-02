@@ -1,0 +1,180 @@
+﻿/* Base styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0e0e0e;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: #000;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid gold;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: gold;
+  font-weight: bold;
+}
+
+.logo .lime {
+  color: limegreen;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #00bfff;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: gold;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: radial-gradient(circle, #111, #000);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: gold;
+}
+
+.hero .lime {
+  color: limegreen;
+  font-weight: bold;
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 1.1rem;
+}
+
+/* Sections */
+section {
+  padding: 3rem 2rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+h3 {
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+/* Screenshot Slider */
+.slider {
+  text-align: center;
+}
+
+.slides {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.slides img {
+  height: 300px;
+  border-radius: 10px;
+  scroll-snap-align: start;
+}
+
+/* Features & Pricing */
+ul {
+  padding-left: 1.5rem;
+}
+
+.pay-btn {
+  display: inline-block;
+  background: gold;
+  color: #000;
+  padding: 0.7rem 1.5rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Testimonials */
+.testimonial-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.5rem;
+  scroll-snap-type: x mandatory;
+}
+
+.testimonial-slider div {
+  background: #1b1b1b;
+  padding: 1rem;
+  min-width: 300px;
+  border-radius: 10px;
+  scroll-snap-align: center;
+  border-left: 4px solid gold;
+}
+
+.testimonial-slider div strong {
+  display: block;
+  color: gold;
+  margin-bottom: 0.5rem;
+}
+
+/* Contact & Review Form */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin-top: 1rem;
+}
+
+#contact input,
+#contact textarea {
+  padding: 0.7rem;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background: #222;
+  color: white;
+}
+
+#contact button {
+  background: limegreen;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#contact button:hover {
+  background: gold;
+}
+
+.whatsapp-link {
+  color: #25d366;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  background: #000;
+  padding: 1rem;
+  color: #888;
+  font-size: 0.9rem;
+}

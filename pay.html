@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Venom Pay - Payment</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script>
+    function showPayment(method) {
+      const sections = document.querySelectorAll('.pay-section');
+      sections.forEach(sec => sec.style.display = 'none');
+      document.getElementById(method).style.display = 'block';
+    }
+
+    function copyText(id) {
+      const text = document.getElementById(id);
+      navigator.clipboard.writeText(text.textContent);
+      alert('Copied: ' + text.textContent);
+    }
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">Venom <span class="lime">V2.0</span></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">← Back to Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Make a Payment</h2>
+    <p>Select your preferred payment method below.</p>
+
+    <div style="margin-top: 2rem;">
+      <button onclick="showPayment('mtn')" class="pay-btn">MTN Mobile</button>
+      <button onclick="showPayment('airtel')" class="pay-btn">Airtel Mobile</button>
+      <button onclick="showPayment('bank')" class="pay-btn">Bank Transfer</button>
+      <button onclick="showPayment('crypto')" class="pay-btn">Crypto (TRC20)</button>
+    </div>
+  </section>
+
+  <!-- MTN -->
+  <section class="pay-section" id="mtn" style="display: none;">
+    <h3>MTN Payment</h3>
+    <p>Send to:</p>
+    <p><strong>+256755353497</strong> <button onclick="copyText('mtnNum')">Copy</button></p>
+    <p id="mtnNum" style="display: none;">+256755353497</p>
+    <p>Names: <strong>OGUGU JEROM</strong></p>
+    <p>After payment, send screenshot to WhatsApp: <a class="whatsapp-link" href="https://wa.me/256755353497" target="_blank">Click to Send</a></p>
+  </section>
+
+  <!-- Airtel -->
+  <section class="pay-section" id="airtel" style="display: none;">
+    <h3>Airtel Payment</h3>
+    <p>Send to:</p>
+    <p><strong>+256755353497</strong> <button onclick="copyText('airtelNum')">Copy</button></p>
+    <p id="airtelNum" style="display: none;">+256755353497</p>
+    <p>Names: <strong>OGUGU JEROM</strong></p>
+    <p>After payment, send screenshot to WhatsApp: <a class="whatsapp-link" href="https://wa.me/256755353497" target="_blank">Click to Send</a></p>
+  </section>
+
+  <!-- Bank -->
+  <section class="pay-section" id="bank" style="display: none;">
+    <h3>Bank Transfer</h3>
+    <p>Bank: <strong>Stanbic Bank</strong></p>
+    <p>Account Name: <strong>OGUGU JEROM</strong></p>
+    <p>Account Number: <strong>9030023793813</strong> <button onclick="copyText('bankAcc')">Copy</button></p>
+    <p id="bankAcc" style="display: none;">9030023793813</p>
+    <p>After payment, send screenshot to WhatsApp: <a class="whatsapp-link" href="https://wa.me/256755353497" target="_blank">Click to Send</a></p>
+  </section>
+
+  <!-- Crypto -->
+  <section class="pay-section" id="crypto" style="display: none;">
+    <h3>Crypto (TRC20)</h3>
+    <p>Network: <strong>TRX Tron (TRC20)</strong></p>
+    <p>UID: <strong>465204855</strong></p>
+    <p>TRC20 Wallet Address:</p>
+    <p><strong id="wallet">TQ7sq6W7Xv2STsEF64u9zwiZdvsnrH6tGZ</strong> <button onclick="copyText('wallet')">Copy</button></p>
+    <p>After payment, send screenshot to WhatsApp: <a class="whatsapp-link" href="https://wa.me/256755353497" target="_blank">Click to Send</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 JeromTrades (JT)</p>
+  </footer>
+</body>
+</html>
